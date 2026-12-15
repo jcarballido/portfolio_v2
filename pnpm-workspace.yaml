@@ -1,0 +1,2 @@
+# Keep this project's lockfile local instead of inheriting an ancestor workspace.
+packages: []
