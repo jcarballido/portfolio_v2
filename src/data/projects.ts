@@ -9,7 +9,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name:'SAFE_CONFIG',
+    name:'Safe_Config',
     url:'',
     media:'',
     summary:'An interactive 3D product configurator that allows a user to customize product with available components and visualize assemblies in real time.',

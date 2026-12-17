@@ -45,6 +45,13 @@
   --color-accent: oklch(62% 0.17 255);
   --font-test:'MyFont';
   --animate-shimmer: shimmer 2s infinite linear;
+  --animate-haze: haze 1s cubic-bezier(.22,.61,.36,1) both;
+
+  @keyframes haze {
+    0%   { opacity: 0;   filter: blur(14px); }
+    40%  { opacity: .45; filter: blur(12px); }
+    100% { opacity: 1;   filter: blur(0); }
+  }
   
   @keyframes shimmer {
     from {
