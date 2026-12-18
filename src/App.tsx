@@ -1,7 +1,7 @@
 const year = new Date().getFullYear();
 import { useState } from 'react';
 import { projects } from './data/projects'
-import Link from '../public/arrow-up-right-svgrepo-com.svg'
+import Link from './assets/arrow-up-right-svgrepo-com.svg'
 
 function Projects() {
 
@@ -50,7 +50,7 @@ function App() {
             <div className='w-full tracking-tighter text-xl text-[#D0C4AD] flex sm:justify-between flex-col items-start sm:flex-row animate-haze sm:items-center'>
               <div className='flex justify-center items-center font-test font-bold '>Jesus Carballido</div>
               <div className="font-normal text-sm  flex gap-6 items-center justify-center tracking-wide " >
-                <a href='placeholder_resume.pdf' target='_blank' rel="noopener noreferrer" className=' '>resume</a>
+                <a href='/placeholder_resume.pdf' target='_blank' rel="noopener noreferrer" className=' '>resume</a>
                 <a href='mailto:jcarballido.eng@gmail.com'>email</a>
                 <a href='https://github.com/jcarballido' target='_blank' rel="noopener noreferrer">github</a>
               </div>
