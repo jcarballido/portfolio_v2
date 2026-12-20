@@ -12,13 +12,13 @@ function Projects() {
       {
         projects.map(p => (
           <div className='flex flex-col gap-2 ' >
-            <a className='group border-b border-[#778493]/20 font-semibold flex justify-between  items-center'  href={p.link}  target="_blank" rel="noopener noreferrer">
-              <div className=''>
-                {p.name}
+            <a className='group border-b border-[#778493]/20 font-semibold flex justify-between  items-center '  href={p.link}  target="_blank" rel="noopener noreferrer">
+              <div className='bg-[length:300%_100%] bg-[position:150%_0] bg-[linear-gradient(90deg,#A8A9A3_40%,#20232A_50%,#A8A9A3_60%)] animate-[shimmer_2s_linear] [animation-delay:1500ms] bg-clip-text text-transparent'>
+                {p.name}  
               </div>
-              <div className='relative flex '>
+              <div className='relative flex items-center'>
                 <div className='absolute opacity-0 transition-all group-hover:visible group-hover:-translate-x-full group-hover:duration-300 group-hover:opacity-100 px-2 font-light'>Demo</div>
-                <img src={Link} className='max-w-8 ' />
+                <div className='shimmer-mask ' />
               </div>
             </a>
             {/* <div className='h-10 bg-gray-300'/>  */}
