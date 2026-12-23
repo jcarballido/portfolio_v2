@@ -51,7 +51,7 @@ function App() {
               <div className='flex justify-center items-center font-test font-bold '>Jesus Carballido</div>
               <div className="font-normal text-sm  flex gap-6 items-center justify-center tracking-wide " >
                 <a href='/Jesus_Carballido_Full_Stack_Resume.pdf' target='_blank' rel="noopener noreferrer" className=' '>resume</a>
-                <a href='mailto:jcarballido.eng@gmail.com'>email</a>
+                <a href='mailto:jcarballido.fseng@gmail.com'>email</a>
                 <a href='https://github.com/jcarballido' target='_blank' rel="noopener noreferrer">github</a>
               </div>
             </div>
